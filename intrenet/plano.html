@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Planos de Internet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <p class="marca">Maxx Fibra</p>
+    <span class="subtitulo">Simulador de Planos</span>
+  </header>
+
+  <main class="container">
+
+    <h1>Simulador de Planos de Internet</h1>
+
+    <form id="formSimulacao">
+
+      <label for="nomeCliente">Nome do cliente</label>
+      <input type="text" id="nomeCliente" placeholder="Digite seu nome">
+
+      <label for="plano">Plano de internet</label>
+      <select id="plano">
+        <option value="">Selecione um plano</option>
+        <option value="200 Mega">200 Mega - R$ 79,90</option>
+        <option value="400 Mega">400 Mega - R$ 99,90</option>
+        <option value="600 Mega">600 Mega - R$ 129,90</option>
+        <option value="1 Giga">1 Giga - R$ 159,90</option>
+      </select>
+
+      <label for="adicional">Serviço adicional</label>
+      <select id="adicional">
+        <option value="">Selecione um adicional</option>
+        <option value="Nenhum">Nenhum - R$ 0,00</option>
+        <option value="Streaming">Streaming - R$ 29,90</option>
+        <option value="Telefonia fixa">Telefonia fixa - R$ 19,90</option>
+        <option value="Streaming + Telefonia">Streaming + Telefonia - R$ 39,90</option>
+      </select>
+
+      <button type="submit" id="simular">
+        Simular contratação
+      </button>
+
+      <button type="button" id="btnLimpar">
+        Limpar
+      </button>
+
+    </form>
+
+    <h2 id="mensagemStatus">Aguardando simulação...</h2>
+
+    <div id="resumo">
+      <p id="resumoCliente"></p>
+      <p id="resumoPlano"></p>
+      <p id="resumoAdicional"></p>
+      <p id="resumoTotal"></p>
+    </div>
+
+  </main> 
+
+  <script src="script.js"></script>
+
+</body>
+</html>
